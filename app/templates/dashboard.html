@@ -63,7 +63,7 @@
       });
 
       async function fetchData(){
-        const res = await fetch('/api/traffic');
+        const res = await fetch('/api/dashboard/traffic');
         const json = await res.json();
         return json;
       }
